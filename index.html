@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id" data-theme="chione">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Chione Cattalea — Birthday &amp; Primordium Hub (Preview)</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <div class="brand">
+        <span class="badge-preview">PREVIEW</span>
+        <span class="brand__name">Primordium Project</span>
+      </div>
+
+      <nav class="switcher" aria-label="Pilih tema talent">
+        <button class="chip" type="button" data-theme="primordium">Agency Hub</button>
+        <button class="chip" type="button" data-theme="sol">Sol Bitna (T1)</button>
+        <button class="chip is-active" type="button" data-theme="chione">Chione Cattalea (T2)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="birthday-banner" id="birthday-banner">
+      <span class="birthday-banner__tag">SPECIAL DAY</span>
+      <span>Happy Birthday, Chione Cattalea! Ini draft kecil buat ngerayain sekaligus preview hub talent &amp; agensi.</span>
+    </div>
+
+    <section class="hero">
+      <p class="eyebrow" id="hero-eyebrow">TALENT 02 • BIRTHDAY EDITION</p>
+      <h1 id="hero-title">Chione Cattalea</h1>
+      <p id="hero-desc" class="hero__desc">
+        Nuansa dingin &amp; elegan untuk preview jadwal stream, tautan resmi, dan katalog merch sebelum nanti dikembangkan ke Laravel.
+      </p>
+      <div class="hero__actions">
+        <a href="#merch" class="btn btn--primary">Lihat Merch Draft</a>
+        <a href="#schedule" class="btn btn--ghost">Jadwal Stream</a>
+        <a href="#roster" class="btn btn--ghost">Roster Talent</a>
+      </div>
+    </section>
+
+    <section id="schedule" class="section">
+      <div class="section__head">
+        <h2>Jadwal Stream (Preview)</h2>
+        <span class="hint">Contoh slot mingguan — nanti bisa diisi sendiri lewat panel Laravel</span>
+      </div>
+      <div class="grid-3" id="schedule-grid"></div>
+    </section>
+
+    <section id="roster" class="section">
+      <h2>Roster Talent</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card__meta">TALENT 01 • @SolBitna</div>
+          <h3>Sol Bitna</h3>
+          <p>Stream interaktif, musik/vokal, dan sesi gaming santai bareng komunitas.</p>
+          <div class="card__tags">
+            <span>Music &amp; Chat</span>
+            <span>Casual Gaming</span>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--small" type="button" data-theme="sol">Preview Tema Sol</button>
+            <a class="link-out" href="https://www.youtube.com/@SolBitna" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__meta">TALENT 02 • @ChioneCattalea</div>
+          <h3>Chione Cattalea</h3>
+          <p>Action RPG, eksplorasi dunia game, dan sesi gambar/kreatif.</p>
+          <div class="card__tags">
+            <span>Action RPG</span>
+            <span>Creative Stream</span>
+          </div>
+          <div class="card__actions">
+            <button class="btn btn--small" type="button" data-theme="chione">Preview Tema Chione</button>
+            <a class="link-out" href="https://www.youtube.com/@ChioneCattalea" target="_blank" rel="noopener noreferrer">YouTube</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="merch" class="section">
+      <div class="section__head">
+        <h2>Merch Showcase (Draft)</h2>
+        <span class="hint">Placeholder katalog — tautan diarahkan ke store resmi agensi</span>
+      </div>
+      <div class="grid-3" id="merch-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>Draft statis GitHub Pages untuk review layout &amp; warna. Tahap lanjut: Laravel (Blade + Eloquent + Policy).</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
